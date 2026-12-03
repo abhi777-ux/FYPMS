@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FYPMS - Final-Year Project Management System</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <a class="brand" href="#/dashboard">FYPMS</a>
+    <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+    <div class="userbox">
+      <a class="bell" href="#/notifications" id="bell" title="Notifications">Notifications <span class="badge" id="badge" hidden>0</span></a>
+      <span class="who" id="who"></span>
+      <button class="btn small ghost" id="logout-btn" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <p class="muted">Loading&hellip;</p>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="assertive" hidden></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/ui.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

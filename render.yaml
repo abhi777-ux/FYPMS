@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: fypms
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start.sh
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: FYPMS_SECRET_KEY
+        generateValue: true
+      - key: FYPMS_COOKIE_SECURE
+        value: "1"
+      - key: FYPMS_SEED_DEMO
+        value: "1"

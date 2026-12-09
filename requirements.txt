@@ -1,6 +1,7 @@
 # FYPMS - Python packages (Python 3.10+; tested on 3.13). sqlite3 ships with Python.
 Flask==3.1.3
 Werkzeug==3.1.9
+gunicorn==23.0.0
 
 # --- testing (only needed to run the test-suite / regenerate the test-case sheet) ---
 pytest==9.1.1

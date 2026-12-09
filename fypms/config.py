@@ -16,7 +16,7 @@ class Config:
     SECRET_KEY = os.environ.get("FYPMS_SECRET_KEY")   # if None, a key file is created in instance/
     SESSION_COOKIE_HTTPONLY = True
     SESSION_COOKIE_SAMESITE = "Lax"
-    SESSION_COOKIE_SECURE = False                     # set True when served over HTTPS
+    SESSION_COOKIE_SECURE = os.environ.get("FYPMS_COOKIE_SECURE") == "1"   # set FYPMS_COOKIE_SECURE=1 when served over HTTPS
     PERMANENT_SESSION_LIFETIME = timedelta(hours=8)
     MAX_FAILED_LOGINS = 5
     LOCKOUT_MINUTES = 15
